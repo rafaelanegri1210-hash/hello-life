@@ -1,2 +1,2 @@
 # hello-life
-esse repositorio é para praticar o fluxo no github
+Eu me chamo Rafaela,tenho 26 anos e estou cursando engenharia de software.
